@@ -1,0 +1,172 @@
+{
+  "Team_AmandaK": {
+    "gestor": "Amanda Karolina",
+    "sdrs": [
+      {
+        "email": "thomas.silva@olist.com",
+        "nome": "Thomas Silva",
+        "ativo": true
+      },
+      {
+        "email": "maria.monteiro@olist.com",
+        "nome": "Maria Monteiro",
+        "ativo": true
+      },
+      {
+        "email": "bianca.azevedo@olist.com",
+        "nome": "Bianca Azevedo",
+        "ativo": true
+      },
+      {
+        "email": "leysiane.mendes@olist.com",
+        "nome": "Leysiane Mendes",
+        "ativo": true
+      },
+      {
+        "email": "renatha.pereira@olist.com",
+        "nome": "Renatha Pereira",
+        "ativo": true
+      },
+      {
+        "email": "ellen.ramos@olist.com",
+        "nome": "Ellen Ramos",
+        "ativo": true
+      },
+      {
+        "email": "anne.santos@olist.com",
+        "nome": "Anne Santos",
+        "ativo": true
+      },
+      {
+        "email": "luiz.kamienski@olist.com",
+        "nome": "Luiz Kamienski",
+        "ativo": true
+      },
+      {
+        "email": "luiza.lourenco@olist.com",
+        "nome": "Luiza Lourenco",
+        "ativo": true
+      }
+    ]
+  },
+  "Team_Amandinha": {
+    "gestor": "Amanda de Oliveira",
+    "sdrs": [
+      {
+        "email": "hemelen.silva@olist.com",
+        "nome": "Hemelen Silva",
+        "ativo": true
+      },
+      {
+        "email": "leonardo.gusso@olist.com",
+        "nome": "Leonardo Gusso",
+        "ativo": true
+      },
+      {
+        "email": "julia.silva@olist.com",
+        "nome": "Julia Silva",
+        "ativo": true
+      },
+      {
+        "email": "maria.lopes@olist.com",
+        "nome": "Maria Lopes",
+        "ativo": true
+      },
+      {
+        "email": "thalita.silva@olist.com",
+        "nome": "Thalita Silva",
+        "ativo": true
+      },
+      {
+        "email": "jorge.sasso@olist.com",
+        "nome": "Jorge Sasso",
+        "ativo": true
+      },
+      {
+        "email": "valeria.souza@olist.com",
+        "nome": "Valeria Souza",
+        "ativo": true
+      },
+      {
+        "email": "diego.goras@olist.com",
+        "nome": "Diego Goras",
+        "ativo": true
+      },
+      {
+        "email": "gustavo.guedes@olist.com",
+        "nome": "Gustavo Guedes",
+        "ativo": true
+      },
+      {
+        "email": "jeniffer.fontes@olist.com",
+        "nome": "Jeniffer Fontes",
+        "ativo": true
+      }
+    ]
+  },
+  "Team_Isa": {
+    "gestor": "Isabella Chiara",
+    "sdrs": [
+      {
+        "email": "larissa.bonfim@olist.com",
+        "nome": "Larissa Bonfim",
+        "ativo": true
+      },
+      {
+        "email": "camila.lazarin@olist.com",
+        "nome": "Camila Lazarin",
+        "ativo": true
+      },
+      {
+        "email": "sardhyla.souza@olist.com",
+        "nome": "Sardhyla Souza",
+        "ativo": true
+      },
+      {
+        "email": "haniel.lisboa@olist.com",
+        "nome": "Haniel Lisboa",
+        "ativo": true
+      },
+      {
+        "email": "daniela.charga@olist.com",
+        "nome": "Daniela Charga",
+        "ativo": true
+      },
+      {
+        "email": "raysa.furquim@olist.com",
+        "nome": "Raysa Furquim",
+        "ativo": true
+      },
+      {
+        "email": "miguel.princival@olist.com",
+        "nome": "Miguel Princival",
+        "ativo": true
+      },
+      {
+        "email": "jenifer.oliveira@olist.com",
+        "nome": "Jenifer Oliveira",
+        "ativo": true
+      },
+      {
+        "email": "geovana.silva@olist.com",
+        "nome": "Geovana Silva",
+        "ativo": true
+      },
+      {
+        "email": "romulo.teixeira@olist.com",
+        "nome": "Romulo Teixeira",
+        "ativo": true
+      },
+      {
+        "email": "leonardo.ramos@olist.com",
+        "nome": "Leonardo Ramos",
+        "ativo": true
+      },
+      {
+        "email": "joao.carmo@olist.com",
+        "nome": "Joao Carmo",
+        "ativo": true
+      }
+    ]
+  }
+}

@@ -1,0 +1,28 @@
+# Segredos - NUNCA versionar
+.env
+*.env
+
+# Dados gerados pelo pipeline (não é código, não deve ir pro git)
+raw_archives/
+valida_arquivo/arquivos_validados/
+output_semanal/output_semanais/
+logs/
+
+# dim_ramal.json É versionado de propósito (arquivo vivo, editado manualmente).
+# Não coloque dim_ramal/ aqui.
+
+# Imagens geradas pelo dashboard (regeneráveis a qualquer momento)
+dashboard_exemplo/*.png
+
+# Arquivos temporários de escrita atômica
+*.tmp
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# OS
+.DS_Store
+Thumbs.db
